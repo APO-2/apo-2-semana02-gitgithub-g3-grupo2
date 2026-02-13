@@ -2,12 +2,91 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>[Poner aquí el nombre de la fruta]</title>
+    <title>🌈 La Mágica Sandía 🍉</title>
+    <style>
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        body {
+            background: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+            background-size: 400% 400%;
+            animation: rainbow 5s ease infinite;
+            font-family: 'Comic Sans MS', cursive;
+            padding: 20px;
+            margin: 0;
+        }
+        h1 {
+            background: linear-gradient(90deg, #ff00ff, #00ffff, #ff00ff, #ffff00, #ff0000, #00ff00, #0000ff);
+            background-size: 200% 200%;
+            animation: rainbow 3s linear infinite;
+            color: white;
+            text-shadow: 3px 3px 0 #ff1493, 6px 6px 0 #00ffff, 9px 9px 0 #ffff00, 12px 12px 0 #00ff00;
+            padding: 30px;
+            border: 10px dashed #ff00ff;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 3em;
+            transform: rotate(-2deg);
+        }
+        p {
+            background: linear-gradient(135deg, #ffd700, #ff69b4, #00ced1, #ff6347, #9370db, #32cd32);
+            padding: 20px;
+            border: 8px solid #ff1493;
+            border-radius: 30px;
+            color: #fff;
+            font-size: 1.5em;
+            text-shadow: 2px 2px 4px #000;
+            margin: 20px;
+            box-shadow: 0 0 30px #ff00ff, 0 0 40px #00ffff, 0 0 50px #ffff00;
+        }
+        p:nth-child(2) {
+            background: linear-gradient(45deg, #ff4500, #ffa500, #ffff00, #adff2f, #00ff7f, #00ced1, #1e90ff, #9370db);
+            border-color: #00ffff;
+        }
+        p:nth-child(3) {
+            background: linear-gradient(90deg, #ff1493, #ff69b4, #ffb6c1, #ffc0cb, #ff69b4, #ff1493);
+            border-color: #ffff00;
+        }
+        a {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #8b00ff);
+            background-size: 300% 300%;
+            animation: rainbow 2s ease infinite;
+            color: white;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-size: 2em;
+            font-weight: bold;
+            border: 6px solid #ff00ff;
+            border-radius: 50px;
+            text-shadow: 2px 2px 0 #000, 4px 4px 0 #ff1493;
+            box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff, 0 0 40px #ffff00, 0 0 50px #00ff00;
+            margin: 30px;
+            transform: scale(1);
+            transition: transform 0.3s;
+        }
+        a:hover {
+            transform: scale(1.2) rotate(5deg);
+            box-shadow: 0 0 40px #ff00ff, 0 0 60px #00ffff, 0 0 80px #ffff00, 0 0 100px #00ff00;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.2);
+            border: 15px double #ff1493;
+            border-radius: 40px;
+            padding: 40px;
+            box-shadow: 0 0 50px rgba(255, 0, 255, 0.8), inset 0 0 50px rgba(0, 255, 255, 0.5);
+        }
+    </style>
 </head>
 <body>
-    <h1>[Poner aquí información sobre la Fruta]</h1>
-    <p>¡Esta fruta es deliciosa y muy nutritiva!</p>
-    <p>Autor: [Nombre del autor de la página].</p>
-    <a href="index.html">Volver al inicio</a>
+    <div class="container">
+        <h1>🌟 LA ESPECTACULAR SANDÍA 🍉✨</h1>
+        <p>� ¡Esta fruta es deliciosa y muy nutritiva! 💧 La sandía es perfecta para el verano, con su cáscara verde rayada por fuera y su pulpa roja jugosísima por dentro llena de semillas negras. 🎨 ¡Es como morder una explosión de frescura! 💦🌈</p>
+        <p>💫 Autor: Santiago Figueroa</p>
+        <a href="index.html">🏠 ¡VOLVER AL INICIO! 🚀</a>
+    </div>
 </body>
 </html>
+
